@@ -129,6 +129,10 @@ The **Ledger** shows a contact's complete transaction history — every purchase
 
 📸 *[Screenshot: A contact's ledger showing transactions and running balance]*
 
+You can also open the ledger directly from the top navigation. Click **Contact Ledger** beside **Payment to Supplier**, search by name or mobile, and select a customer, supplier, or barterer. The search follows your contact permissions.
+
+On the cloud installation, open the contact's **Payments** tab to delete a sale payment entered in the cloud, including one applied to a workstation invoice. You need permission to delete sale payments. The cloud installation protects workstation-entered sale payments from deletion.
+
 > 💡 **Tip:** Use the date filter to see transactions for a specific time period.
 
 ---
@@ -136,6 +140,8 @@ The **Ledger** shows a contact's complete transaction history — every purchase
 ## How to Record a Payment
 
 ### Receiving Payment from a Customer
+
+In **Pay Due Amount**, **Full ledger balance** shows the account total for staff with access to all locations. Staff with restricted access see the balance for the payment location shown beside the balance. **Amount** defaults to the net **Today Pay** total for the current location and date filters, including outstanding workstation invoices synced to the main installation. Review the invoice allocations before saving. Check the main installation for payments already received before collecting against a synced invoice on a workstation, as the workstation's local copy can still show the earlier balance.
 
 1. Go to **Contacts → Customers**.
 2. Click the **Actions** button next to the customer.

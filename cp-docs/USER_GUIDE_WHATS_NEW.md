@@ -1,5 +1,86 @@
 # What's New - User Guide
-**Updated:** 2026-11-21
+**Updated:** 2026-12-04
+
+## Load Stock Transfer Products from Purchase - 2026-12-04
+
+1. Open **Business Settings → Stock Transfer**, enable **Enable Load Products from Purchase**, and save the settings.
+2. Open **Stock Transfers → Add Stock Transfer** and select **Location From** and **Location To**.
+3. Under **Load Products from Purchase**, select a received purchase invoice from the source location and click **Load Products**. The dropdown shows the latest 200 received purchases for that location.
+4. Review the loaded products and quantities, make any needed adjustments, and save the transfer. The initial quantities come from the purchase lines' remaining quantities; normal stock availability checks apply.
+
+## Held History Outstanding Deliveries - 2026-12-04
+
+- In **Held & Delivery History**, a sale invoice number appears in red while its product line still has held stock. This includes lines with pending or partial delivery notes. Hover over a red invoice number to see the remaining quantity.
+
+## Monthly Deliveries Opening Stock - 2026-12-04
+
+- In **Reports → Stock Reports → Monthly Deliveries V/S Stock Closing Report**, select a month and location. **Opening Stock** shows the on-hand balance at the end of the previous month, including invoice-linked returns posted by then.
+## Stock Value Report Opening Balance - 2026-12-04
+
+- Open **Reports → Stock Value Report**, choose **As of Date**, and open **Details**. **Opening Stock** shows the previous day’s closing quantity. The **Purchase** column includes received purchases from the selected date onward.
+## POS Line Subtotals - 2026-12-04
+
+- In the POS cart, **Subtotal** shows each line amount without a currency symbol.
+## Cloud Payments on Workstation Invoices - 2026-12-02
+
+- On the cloud installation, open the contact's **Payments** tab to delete a sale payment entered in the cloud. The action requires permission to delete sale payments.
+
+## Direct Sale Return Stock - 2026-12-02
+
+- Save a direct sale return to restore stock immediately at the selected location. Open or reload **Products → Stock Quantity Report** to see the new quantity.
+
+## POS Buttons After Dojo Payment - 2026-12-02
+
+- After **Dojo Pay** confirms payment, choose whether to print the receipt. The POS buttons are available for the next sale on the same screen.
+
+## Sales Order Quantity on Add Sale - 2026-12-01
+
+- In **Business Settings → Sale**, select the location, turn off **Enable Sales Order**, and save. **Add Sale** hides **Sales Order Quantity** for that location and continues to show current stock.
+
+## Tax Report Column Sorting - 2026-12-01
+
+- On **Reports → Tax Report**, click any column heading to sort the filtered rows on that tab. Click again to reverse the order. This includes **Payment Method** and each tax-rate column.
+
+## Classic Sale Invoice Tax Columns - 2026-12-01
+
+- Edit a Classic sale layout under **Settings → Invoice Settings → Invoice Layouts**. In **Product details to be shown**, select **Show Tax Group Columns Separately**. The group taxes print in individual columns before the line totals at the far right.
+
+## Delivery Note Return Date - 2026-12-01
+
+- In **Sales → Delivery Notes → Actions → Return Delivery Note**, choose the **Return Date** before saving. It defaults to today. The selected date appears on the printed return.
+
+## Customer Contact Payment Balance - 2026-11-30
+
+- Open **Pay Due Amount** on the customer ledger in the main installation. **Amount** includes outstanding invoices synced from workstations and follows the location and date filters. Review the **Today Pay** allocations before saving.
+
+## Subscription Renewal Links - 2026-11-30
+
+- Click **Subscribe** in the expired-subscription notice to open your business's subscription page. If you have an old bookmark, sign in and the application redirects you to the current page.
+
+## Delivery Note Returns - 2026-11-29
+
+- On **Sales → Delivery Notes**, open **Actions → Return Delivery Note** for a note with dispatched items. Enter the quantity received back for each item and save.
+- Open the return from the same list to view or print it. Stock still owed to the customer can be redelivered against the original sale. Use **Sale Return** for a refund or invoice adjustment.
+
+## Restaurant KOT Printing and Product Printer Filter - 2026-11-29
+
+- Add or edit a product and select one or more printers in **KOT Printer Name**. Each assigned station receives the product on its ticket. Existing single-printer assignments stay selected.
+- In **Hardware Setup**, confirm the Windows Hardware Service is connected and save the hardware setup. Under **Business Settings → POS**, turn on **Enable Printer Based Group KOT** for the location. Set the station printers' **Path** to the Windows queue that should receive their combined ticket.
+- POS queues each station ticket and then one combined **GROUP KOT** per path. With all station paths set to **CHINESE**, that printer receives its own station ticket and a second ticket containing the order from all those stations. Items sent to two stations appear once on the combined ticket.
+- The same routing applies to new orders and KOT reprints. On **Products → Report Filters**, use **KOT Printer Name** to check which products are assigned to a station. The Stock Report tab and its Excel export use that selection too.
+
+See **Tables, Kitchen & Service** for workstation setup and **Adding & Managing Products** for product assignments and filtering.
+
+## Sales, Products, Pricing, and Offline Sync - 25–28 November 2026
+
+- **Scheme Quantity returns** — In **Business Settings → Sale**, enable **Enable Scheme Quantity** for the location. Give the role **Enable Scheme Quantity Column** and permission to edit it. On a direct or invoice-linked return, enter paid items under **Return Quantity** and free items under **Scheme Quantity**. A scheme-only return restores stock without a refund. Open **Products → Stock History** to review the **Sale Scheme** and **Return Scheme** rows.
+- **Quick Contact Ledger** — Click **Contact Ledger** beside the supplier payment shortcut in the top navigation. Search by name or mobile, then select a customer, supplier, or barterer to open that contact's ledger. Results follow your contact permissions.
+- **Workstation downloads** — Under **Offline Sync → Download**, retry **Location Settings** after the update. To download people, sync **Security Role** before **User List**. Staff profiles with login disabled can sync without a role. If a login-enabled user has no role in the cloud, assign one there before syncing again.
+- **Table orders in the cloud** — Upload sales from the workstation. The **Table** column in the cloud Sales or POS list shows the table on the uploaded order. Retry sales sync if a previously uploaded invoice from the same workstation has a missing table.
+- **Dojo** — In **Business Settings → Sale**, select the location and save its Dojo API key. Edit that location under **Business Locations** and set its Dojo terminal. Select the configured location in POS to see **Dojo Pay**. When comparing a register with Dojo takings, use the same location, time range, and payment type.
+- **Invoice tax and reprints** — Review inline and invoice tax separately in **Sale Details**. To filter by a rate, choose **Tax Type** in **Reports → Tax Report**. To print several invoices, select them in the Sales list and click **Reprint Invoices**.
+- **Products list** — Product rows and their headers stay aligned as you scroll the table horizontally or resize the page.
+- **Public pricing** — Activate the **MONTHLY** group in **Selling Price Groups** to offer monthly pricing. Eligible one-time offers display the original and introductory prices on the pricing page.
 
 ## User Edit Form and HRM Access - 2026-11-21
 
