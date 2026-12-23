@@ -27,6 +27,14 @@ Reports are your window into how your business is performing. {application_name}
 
 ## Business & Profit Reports
 
+### Check profit after a discount, cancellation or reindex
+
+1. Set the same dates and location on both reports. Use the original sale dates for customer **Ledger Discount 3**. That discount reduces sales margin immediately and survives stock reindexing.
+2. For supplier discounts, wait for the affected product reindex to finish before comparing costs. A lower purchase cost can increase margin. Verify split purchases and returns separately. Linked returns use the original purchase cost and standalone returns use their recorded cost.
+3. Check whether an invoice is marked **Invoice Canceled**. Cancelled FBR sales and their cost allocations are excluded from **Profit / Loss**, sales analysis and product sales reports. Valid returns remain separate.
+
+A stock reindex can change cost allocations, including those for items without stock tracking. Compare the affected item histories before assuming a difference came from a new payment.
+
 ### Monthly Sales V/S Stock Closing Report
 
 Use this report to compare each stock-enabled product's daily sale quantity with its end-of-day stock quantity for every date in a selected month.

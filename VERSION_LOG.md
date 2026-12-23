@@ -1,5 +1,301 @@
 # Version Log
 
+## 23 December 2026 - Commission agents on new direct sale returns (9.01.0)
+
+- **Commission Agent** and **Commission Agent 2** each follow **Default None** for the selected return location. A required dropdown can start at **None** and needs an agent before saving.
+
+## 23 December 2026 - Commission agents on direct sale return edits (9.01.0)
+
+- Editing a direct sale return keeps saved agents selected. Each unassigned dropdown with **Default None** enabled at the return's location shows **None**.
+
+## 23 December 2026 - Commission agents on Sell Edit (9.01.0)
+
+- Sell Edit checks **Default None** separately for Commission Agent and Commission Agent 2 at the sale's location. Unassigned fields with this option enabled show **None**. Saved agents remain selected.
+
+## 23 December 2026 - Commission agents on POS edit (9.01.0)
+
+- POS edit now shows **None** for each unassigned commission agent with **Default None** enabled at the bill's location. Existing selections stay selected.
+
+## 23 December 2026 - POS commission agent defaults (9.01.0)
+
+- POS now uses **Default None** independently for both commission agent dropdowns. Both dropdowns refresh when the next bill starts.
+
+## 23 December 2026 - Commission agent defaults (9.01.0)
+
+- Added independent **Default None** checkboxes for Commission Agent and Commission Agent 2. New direct sales, quotations and sales orders can start with either dropdown unassigned. Copied agents and existing assignments are preserved.
+
+## 23 December 2026 - Linked records in encoded builds (9.01.0)
+
+- Made model links explicit across the application and its modules so ionCube builds can resolve related records even when the calling method name is unavailable. Attachments now use the existing model type and ID columns.
+
+## 23 December 2026 - Attendance by shift (9.01.0)
+
+- Fixed the employee lookup for shift assignments so attendance can display employee names on encoded workstations.
+
+## 23 December 2026 - Product notes (9.01.0)
+
+- Protected the product lookup when opening a saved note for editing.
+
+## 23 December 2026 - Subscription details (9.01.0)
+
+- Made the saved package ID explicit when displaying an existing subscription, including historical packages.
+
+## 23 December 2026 - Workstation login (9.01.0)
+
+- Fixed a false “Sorry, your business is inactive!!” message in encoded builds. Login now looks up the business using the user's saved business ID. Inactive businesses remain blocked.
+
+## 23 December 2026 - Zero-balance draft and quotation conversion
+
+- Verified that **Convert to invoice** preserves both lines of an equal-value exchange and finalizes it as paid without adding a payment. The conversion still checks for an unpaid difference or an incorrect saved zero total.
+
+## 23 December 2026 - Zero-balance exchanges on Add Sale and Edit Sale
+
+- Verified that the shared return calculation preserves positive and negative quantities on direct sales. An equal-value exchange can be finalized or edited without payment. A positive unpaid difference still goes through the customer credit check.
+
+## 23 December 2026 - Zero-balance POS exchanges
+
+- Fixed a false credit-limit warning when a negative-quantity return exactly offsets a sale. Cash and Multiple Pay now keep the invoice total and payment at zero. Credit limits still apply to any unpaid balance.
+
+## 23 December 2026 - Stock adjustment guide clarification
+
+- The Stock Management guide now explains which variations Group (All) requests, how to check missing rows and when to enter physical counts. This documentation update follows review 10-A1.129 and changes no stock processing.
+
+## 23 December 2026 - Encoded Build
+
+- The encoded build accepts the configured Friends ePOS domain and its subdomains.
+
+## 23 December 2026 - Business names on sales
+
+- Add Sale and Edit Sale display the business name when a customer has no personal name.
+
+## 23 December 2026 - Business names on returns
+
+- Sale returns carry the business customer’s name through entry, editing, viewing and printing.
+
+## 23 December 2026 - Tax-inclusive POS prices
+
+- POS uses the selected location’s inclusive setting for products with tax type None, even for a walk-in customer. Explicit product tax settings still apply.
+
+## 23 December 2026 - Credit limits at POS checkout
+
+- New and edited POS sales check the final total against net payments. A zero credit limit blocks an unpaid balance.
+
+## 23 December 2026 - Credit limits on direct sales
+
+- Add Sale and Edit Sale verify recorded payments before finalizing a zero-limit customer’s invoice.
+
+## 23 December 2026 - Draft and quotation conversion
+
+- Quick conversion checks payments already recorded. A rejected conversion leaves the draft or quotation available.
+
+## 23 December 2026 - Sales order fulfillment
+
+- Final invoices from sales orders must match the order customer and pass the credit check for the amount invoiced.
+
+## 23 December 2026 - Resuming a suspended sale
+
+- Releasing a suspended sale checks saved payments and any changes to the bill, including when only payment details are updated.
+
+## 23 December 2026 - Dojo card payments
+
+- Checkout waits for a confirmed capture. An existing card payment cannot be increased or reused for another cart.
+
+## 22 December 2026 - Business names at POS
+
+- The POS customer field shows a business name even when the personal name is empty.
+
+## 22 December 2026 - Cancelled invoices in customer ledgers
+
+- FBR DI invoices marked Invoice Canceled are excluded from ledger entries and opening balances.
+
+## 22 December 2026 - Customer balances and collections
+
+- Customer balances and Total Sale Due exclude cancelled invoices and their associated payments. Collection checks reject a newly cancelled selection.
+
+## 22 December 2026 - Dashboard sales and dues
+
+- Dashboard Total Sales, Invoice Due and sales charts exclude cancelled invoices.
+
+## 22 December 2026 - Sales and profit reports
+
+- Sales analysis, product reports and Profit / Loss exclude cancelled sales and their cost allocations. Valid returns remain separate.
+
+## 22 December 2026 - Cancelled invoices and stock
+
+- Stock history and reindexing ignore cancelled sale issues and remove related cost allocations during a rebuild.
+
+## 22 December 2026 - Sale rounding method
+
+- Each location can choose None, Nearest, Up or Down and a separate rounding increment. The signed difference applies to the final payable amount.
+
+## 22 December 2026 - Supplier invoice discounts
+
+- Ledger Discount 3 allocates the entered supplier discount across eligible purchase lines and accounts for previous discounts when Calculate Discount on New Cost is enabled.
+
+## 22 December 2026 - Editing and reindexing discounts
+
+- Submit and Reindex uses the invoices shown on the form. Payment-linked discounts are protected against replacement or deletion.
+
+## 22 December 2026 - Recalculate Ledger Discount 3
+
+- A location preview identifies supplier cost allocations that need correction. Applying changes preserves supplier payments, discount totals and recorded percentages.
+
+## 22 December 2026 - Customer invoice discounts
+
+- Customer Ledger Discount 3 credits the customer and reduces margin on the original sale dates. Stock reindexing retains the discount. Linked sales and lines are protected from deletion.
+
+## 22 December 2026 - Scale prefixes in the SKU field
+
+- The POS SKU field checks the exact SKU before interpreting a weighing-scale label. A prefix alone cannot select an unrelated product.
+
+## 22 December 2026 - Scale prefixes in product search
+
+- The combined search on POS and Add Sale applies the same checks to numeric scale codes while preserving deliberate selection from suggestions.
+
+## 22 December 2026 - Warehouse stock and expiry reports
+
+- Stock Summary separates physical, reserved and available quantities. Expiry reporting considers remaining received lots within the permitted warehouse selection.
+
+## 22 December 2026 - Warehouse movements and transfers
+
+- Movement reports use the incoming or outgoing side for the selected warehouse and retain the direction of adjustments. Transfer reports respect warehouse access.
+
+## 22 December 2026 - Warehouse expiry visibility
+
+- Turning off Enable Product Expiry hides the warehouse expiry report and the Expiry Date column on warehouse stock.
+
+## 22 December 2026 - Warehouse lot visibility
+
+- Enable Lot Number controls the lot column on warehouse stock, movements and expiry reports independently of expiry tracking.
+
+## 22 December 2026 - Lot numbers on transfers
+
+- Warehouse transfer creation, editing, detail views and printing follow the lot number setting.
+
+## 22 December 2026 - Product location filters
+
+- The product list refreshes when the business location changes and counts matching rows for All, None and individual locations.
+
+## 22 December 2026 - Warehouse locations in Products
+
+- The Business Location filter offers permitted warehouse locations and shows stock for the selected warehouse.
+
+## 22 December 2026 - Single-product selling prices
+
+- When duplicate active variations share a single product’s SKU, the list uses the same first active variation as Edit. Stock still includes all copies.
+
+## 22 December 2026 - Selling price group controls
+
+- Products hides the Price Group column, Group Selling Price filter and Inclusive On Group Price tax option when there are no price groups.
+
+## 22 December 2026 - Saved column visibility
+
+- Profile changes preserve unrelated column preferences. Saving other user settings no longer clears the layout, and the POS list respects saved choices.
+
+## 22 December 2026 - Workstation staff downloads
+
+- Staff downloads support records without login access and preserve local column preferences when the cloud omits them. Explicit cloud settings still apply.
+
+## 22 December 2026 - Workstation Transaction Synchronization
+
+- Automatic sync and Sync All include sale returns, purchases and expenses alongside sales. Sale return failures and conflicting cloud records remain visible and pending.
+
+## 22 December 2026 - Workstation Cash Register Numbers
+
+- New workstation cash register numbers include the configured location and station IDs; existing register names remain unchanged.
+
+## 22 December 2026 - Workstation Sales and Cash Register Sync
+
+- Sales sync now reports a pending cash-register close separately when the cloud register or Connector route returns 404. Other register closures can continue.
+
+## 21 December 2026 - Stock reindex progress
+
+- Reindex notifications identify the current item within a location. A long-running location can show the same percentage across multiple items.
+
+## 21 December 2026 - Cancelling a stock reindex
+
+- Cancellation targets the selected job. A queued cancellation prevents a delayed start. During processing, an interrupted item rolls back and earlier completed items remain.
+
+## 21 December 2026 - Rebuilt stock costs and returns
+
+- Reindexing rebuilds split purchase costs without duplicate allocations, corrects return costs and clears inappropriate costs on products without stock tracking.
+
+## 19 December 2026 - Customer IDs in Sales List
+
+- The customer name shows the saved customer ID on hover when available.
+
+## 19 December 2026 - Download invoice products as Excel
+
+- Download Excel creates an .xls file compatible with the Add Sale product import template.
+
+## 19 December 2026 - Imported prices and discounts
+
+- The sales import applies supplied prices and percentage discounts subject to the user’s permissions and discount limit.
+
+## 17 December 2026 - WooCommerce order sync
+
+- Order sync and recovery use consistent time boundaries to avoid missing orders after a time zone shift.
+
+## 17 December 2026 - Expense payment accounts
+
+- Expense payments and refunds use the enabled default account for the actual method and location when no account was supplied. Explicit selections are preserved.
+
+## 17 December 2026 - Missing products during download
+
+- Product download checks for older cloud products missing locally after processing recent changes.
+
+## 17 December 2026 - Sales totals and payment status during sync
+
+- Sales upload accounts for rounding, line discounts and net payments when checking cloud totals and payment status.
+
+## 17 December 2026 - Sales sync retries
+
+- Manual sync checks older invoices with rounding or discounts in batches. Verified invoices drop out of the repair list and failed checks remain pending.
+
+## 17 December 2026 - Default location on Add Sale
+
+- New direct sales use the signed-in user’s permitted default and load settings for that location. An unavailable preference produces a warning.
+
+## 17 December 2026 - Location license coverage
+
+- Location licensing recognizes additional branches covered by the main subscription. An unavailable saved preference remains visible when editing a user.
+
+## 17 December 2026 - Cash register report performance
+
+- The register report counts matches separately and calculates sales totals for the displayed rows.
+
+## 17 December 2026 - Stock reindex coordination
+
+- The application and queue worker share progress and cancellation information to reduce overlapping reindex runs.
+
+## 15 December 2026 - Browser receipt printing
+
+- Eligible POS checkouts can open browser print preview when Browser based is selected or the hardware service is unavailable.
+
+## 15 December 2026 - Restoring a customer display
+
+- Closing POS saves the last customer-window position. A missing monitor or denied placement permission no longer overwrites the saved screen.
+
+## 14 December 2026 - Classic receipt amounts
+
+- The Classic receipt places the pre-tax Amount before Sales Tax Rate when the amount column is enabled.
+
+## 14 December 2026 - Fractional unit tax
+
+- Direct sales retain fractional unit tax when visible amounts use whole currency units. Percentage invoice tax uses the selected rate after discount.
+
+## 14 December 2026 - Product history by location
+
+- Product Stock History includes permitted historical locations even when a branch license has expired. Reindexing remains limited to eligible locations.
+
+## 14 December 2026 - Editing drafts in Big Buttons
+
+- Opening a saved draft now displays the Big Buttons cart and payment controls.
+
+## 14 December 2026 - Big Buttons exit
+
+- The EXIT button in the Big Buttons footer returns to the POS list.
+
 ## 14 December 2026 - POS Draft button and label
 
 - Added Draft beside Sales in the Big Buttons footer. It follows the standard POS permissions and draft settings.
@@ -44,7 +340,7 @@
 
 ## 11 December 2026 - Stock Adjustment Product Groups
 
-- Selecting **Group (All)** in the Add Stock Adjustment product search adds every variation of the product as a separate row. Existing rows retain their entered quantities and costs.
+- On Add Stock Adjustment, choose the location and adjustment type first. **Group (All)** requests separate rows for eligible variations. Existing matches normally keep their entries. Check quantities, costs and missing rows before saving. Changing the location or type clears the rows.
 
 ## 11 December 2026 - Copy Quotation
 

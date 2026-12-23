@@ -124,6 +124,16 @@ Use the **Supplier** report filter to show products assigned to that supplier as
 
 To check printer assignments, open **Report Filters** and choose a **KOT Printer Name**. Products assigned to the selected printer appear whether it is their only printer or one of several. Choose **All** to clear the filter. The same selection applies to the **Stock Report** tab and its Excel export.
 
+### Compare stock and selling prices
+
+- Under **Report Filters → Business Location**, choose **All** for the permitted list, **None** for unassigned products or a specific shop or warehouse. Wait for the result count to refresh. Compare a warehouse’s on-hand quantity with the same warehouse in Stock Summary.
+- Search for the exact SKU. When a single product has duplicate active variations with the same SKU, the list and Edit use the first active match for price. Stock can include quantities from all copies. Check whether you are comparing prices including or excluding tax.
+- If there are no selling price groups, the **Price Group** column, **Group Selling Price** filter and **Inclusive On Group Price** tax choice are hidden. Check your column settings if groups exist and the column is still missing.
+
+### Download missing products to a workstation
+
+Open **Synchronization → Download Synchronization** and run **Products → Sync**. Wait for the check for older missing products to finish. Compare the same locations and statuses on both lists and verify a missing SKU before repeating the download.
+
 ## How to Edit a Product
 
 1. Go to **Products → List Products**.
@@ -152,7 +162,13 @@ Your role must allow you to view product stock history.
 
 ---
 
+### Check stock at another location
+
+In **Product Stock History**, select the location tab before checking quantities. A permitted branch with an expired license can still show its history. Reindexing remains limited to eligible branches, including when you choose all locations. A cancelled FBR sale should not reduce the running balance.
+
 ## How to Add Product Notes
+
+To check an existing note, open **Products → Products Note** with permission to edit notes. Select **Edit** for the note. The **Product** field shows the linked product name and SKU. You can close the form without saving if you are only checking the link.
 
 Product Notes help staff record product-specific reminders, warnings, or handling instructions without changing the product master data.
 

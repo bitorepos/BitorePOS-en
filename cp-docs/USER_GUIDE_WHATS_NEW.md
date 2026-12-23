@@ -1,5 +1,302 @@
 # What's New - User Guide
-**Updated:** 2026-12-14
+**Updated:** 2026-12-23
+
+## Commission agents on new direct sale returns - 2026-12-23
+
+With **Enable Direct Sale Return** checked, configure **Default None** separately for **Commission Agent** and **Commission Agent 2** in **Business Settings → Sale**. Click **Update Settings**. In **Sale Returns List → Add**, choose the return location. Each checked dropdown starts at **None**. Select an agent if required.
+
+## Commission agents on direct sale return edits - 2026-12-23
+
+In **Sale Returns List**, choose **Actions → Edit** on a direct return. Saved agents stay selected. Each unassigned dropdown shows **None** when its **Default None** setting is checked at the return's location. Select any required agents before saving.
+
+## Commission agents on Sell Edit - 2026-12-23
+
+When you edit a sale from **Sales List**, each commission agent dropdown uses its own **Default None** setting under **Business Settings → Sale** for that location. Checked fields show **None** when unassigned. Saved agents remain selected.
+
+## Commission agents on POS edit - 2026-12-23
+
+When you edit a POS bill, **Commission Agent** and **Commission Agent 2** follow their own **Default None** checkboxes in **Business Settings → Sale** for the bill's location. An unassigned field shows **None** when checked. Saved agents remain selected.
+
+## POS commission agent defaults - 2026-12-23
+
+POS uses the same **Default None** settings as direct sales. Under **Business Settings → Sale**, select the register location, tick either or both agent checkboxes and click **Update Settings**. Reopen POS to see **None** under each enabled agent label.
+
+## Commission agent defaults - 2026-12-23
+
+In **Business Settings → Sale**, choose the location and set either commission agent to a selectable list. Tick **Default None** for each dropdown you want to start unassigned and click **Update Settings**. On new direct sales, quotations and sales orders, choose an agent only when needed or required.
+
+## Linked records in encoded builds - 2026-12-23
+
+Install the matching application and module update together. Existing links, including those between attachments and their owners, use the saved records. No data import is needed for this fix.
+
+## Attendance by shift - 2026-12-23
+
+With access to all attendance, open **Attendance → Attendance by shift** and choose a date with a recorded shift clock-in. Check employee names under **Present** and **Absent**.
+
+## Product notes - 2026-12-23
+
+With permission to edit notes, open **Products → Products Note** and select **Edit** on an existing note. The **Product** field shows the saved product name and SKU.
+
+## Subscription details - 2026-12-23
+
+With package subscription access, open **Package Subscription → All Subscriptions** and select **View** on a saved subscription. The details show the linked package name.
+
+## Workstation login - 2026-12-23
+
+- If an active business was incorrectly reported as inactive, install the updated workstation build. Enter your **Username** and **Password** and select **Login**. Users with login access can sign in with their existing accounts.
+
+## Zero-balance draft and quotation conversion - 2026-12-23
+
+- Check that the saved sale and return offset each other and the total is 0.00. From **Drafts List** or **Quotations List**, choose **Actions → Convert to invoice** and confirm. A settled exchange shows **Paid** without adding a payment.
+
+## Zero-balance exchanges on Add Sale and Edit Sale - 2026-12-23
+
+- Enter the sale and return on separate lines. Check that **Total Payable** is 0.00, choose **Final** and save without adding a payment. When editing, check any existing payments before saving.
+
+## Zero-balance POS exchanges - 2026-12-23
+
+- Enter the replacement with a positive quantity and the returned item with a negative quantity. When **Total Receivable** is 0.00, tap **Cash** or choose **Multiple Pay**, leave all amounts at 0.00 and tap **Save**. No payment is required.
+
+## Stock adjustment guide clarification - 2026-12-23
+
+- The **Stock Management** guide explains how to verify grouped variations, physical counts and any recovery amount before saving. Choose the location and type first. Changing either clears the rows.
+
+## Encoded Build - 2026-12-23
+
+- When updating an encoded installation, use the build for your authorized domain. Check that the main site and each configured shop subdomain open after the update.
+
+## Business names on sales - 2026-12-23
+
+- Choose a business customer in **Add Sale** or reopen an invoice in **Edit Sale**. Check the business name and customer ID before saving.
+
+## Business names on returns - 2026-12-23
+
+- Select the original sale when applicable. Check the name on the return form, then open the saved return and its print preview.
+
+## Tax-inclusive POS prices - 2026-12-23
+
+- Check **Business Settings → POS → Is Tax Inclusive on POS?** for the selling location. With an inclusive price of 1.90, the unit price can show 1.90 with tax already included.
+
+## Credit limits at POS checkout - 2026-12-23
+
+- For a **0.00** credit limit, cover the full total with one or more payments. Subtract any change from the tendered amount. A blank credit limit leaves credit unrestricted by this setting.
+
+## Credit limits on direct sales - 2026-12-23
+
+- Choose **Final** and compare the total with saved and new payments. If you cannot enter payments, have an authorized user record any shortfall.
+
+## Draft and quotation conversion - 2026-12-23
+
+- If a zero-limit customer still owes money, open the document for editing, enter full payment and finalize. A zero total needs no payment.
+
+## Sales order fulfillment - 2026-12-23
+
+- Select the order for the same customer in **Add Sale**. Verify the quantities invoiced now and cover the resulting total for a zero-limit customer. Check which payments actually appear on the invoice.
+
+## Resuming a suspended sale - 2026-12-23
+
+- Open **View Suspended Sales**, resume the bill and recheck the total. For a zero-limit customer, collect the full remaining balance before finalizing.
+
+## Dojo card payments - 2026-12-23
+
+- If a card payment succeeds but the sale fails to save, check the terminal result and invoice before trying again. Avoid a second charge. A declined or cancelled payment leaves the sale unsubmitted.
+
+## Business names at POS - 2026-12-22
+
+- Open the business contact and check **Business Name**. Select it again at POS or start a new sale to verify the default walk-in name.
+
+## Cancelled invoices in customer ledgers - 2026-12-22
+
+- Open **Contacts → View → Ledger** and choose the reporting period. Use **Sales List** to look up the cancelled document itself.
+
+## Customer balances and collections - 2026-12-22
+
+- Refresh the customer list and reopen the payment screen if a selected invoice was cancelled. Select only outstanding invoices.
+
+## Dashboard sales and dues - 2026-12-22
+
+- Refresh the dashboard and compare the same dates and locations in the sales report. Check cancellation status when reconciling a difference.
+
+## Sales and profit reports - 2026-12-22
+
+- Run both reports for the same location and dates. Check valid returns separately when comparing sales with gross profit.
+
+## Cancelled invoices and stock - 2026-12-22
+
+- Check the item’s **Product Stock History** at the selling location. After reindexing, check the running quantity and any separate return movements.
+
+## Sale rounding method - 2026-12-22
+
+- In **Business Settings → Sales**, set **Amount rounding method** and the increment. Save and check **Round Off** on a new sale. With a 0.50 step, 12.30 becomes 12.50 with Nearest or Up and 12.00 with Down.
+
+## Supplier invoice discounts - 2026-12-22
+
+- Enable **Ledger Discount 3** for the location. In the supplier ledger choose **Add Invoice Discount**, load the purchases and review the amount. Reindex affected products to reflect the revised costs in margin reports.
+
+## Editing and reindexing discounts - 2026-12-22
+
+- Review the invoice list before submitting an edit. If reindexing stops after the discount was saved, resume the reindex without saving the discount again.
+
+## Recalculate Ledger Discount 3 - 2026-12-22
+
+- In **Business Settings → Contact**, open **Recalculate Ledger Discount 3**. If zero need correction, close the preview and review any skipped entries. Otherwise review the changes, choose automatic reindexing if needed, confirm and select **Apply corrections**.
+
+## Customer invoice discounts - 2026-12-22
+
+- From the customer ledger choose **Add Invoice Discount** and select eligible final sales. Review the amount before tax and invoice-wide discounts, excluding returns and free units. Save and check profit for the original sale dates. No stock reindex is needed.
+
+## Scale prefixes in the SKU field - 2026-12-22
+
+- Enter the entire SKU and press **Enter**. A normal SKU beginning with 22 still works when 22 is the scale prefix. If the code is missing, acknowledge the warning and scan again.
+
+## Scale prefixes in product search - 2026-12-22
+
+- With SKU search enabled, enter the full code in **Enter Product name / SKU / Scan bar code**. For a partial name or SKU, choose the intended suggestion explicitly.
+
+## Warehouse stock and expiry reports - 2026-12-22
+
+- Open **Warehouses → Reports**, choose a warehouse and compare **Stock Summary** with stock for the same products. Use the expiry period to narrow the remaining lots.
+
+## Warehouse movements and transfers - 2026-12-22
+
+- Filter movements and transfers by the same warehouse and period. Check the source for issues and the destination for receipts.
+
+## Warehouse expiry visibility - 2026-12-22
+
+- In **Business Settings → Product**, check **Enable Product Expiry**. Save and reopen warehouse stock and the reports menu.
+
+## Warehouse lot visibility - 2026-12-22
+
+- Check **Enable Lot Number** under **Business Settings → Product**. Expiry dates can remain visible when lot numbers are hidden.
+
+## Lot numbers on transfers - 2026-12-22
+
+- After changing lot tracking, reopen the transfer and its print preview to check the columns.
+
+## Product location filters - 2026-12-22
+
+- In **Products → Report Filters**, choose **All** for the permitted list or **None** for products without a location assignment. Compare the filtered count.
+
+## Warehouse locations in Products - 2026-12-22
+
+- Choose the warehouse under **Products → Report Filters → Business Location**. Check the on-hand quantity against that warehouse’s stock.
+
+## Single-product selling prices - 2026-12-22
+
+- Find the exact SKU and compare **Selling Price** with **Edit** using the same tax display. Check **Last Cost** separately.
+
+## Selling price group controls - 2026-12-22
+
+- Check **Selling Price Groups** first. Once a group is available, check your column preferences if the group column remains hidden.
+
+## Saved column visibility - 2026-12-22
+
+- Open **Profile → Column Visibility**, change the required columns and save. Reopen the list to check the saved layout. Use the profile for persistent choices.
+
+## Workstation staff downloads - 2026-12-22
+
+- After downloading users, check the affected profile. A user who can sign in needs a valid role for the business. Correct any rejected staff record and retry.
+
+## Workstation Transaction Synchronization - 2026-12-22
+
+- Automatic transaction synchronization and **Sync All** attempt sales, sale returns, purchases and expenses for users with the required permissions. Purchase and expense uploads run in batches. Automatic sync waits until recent sale returns are eligible before uploading them.
+- Use **Synchronization → Upload Synchronization → Sale Returns → Sync** to retry returns manually. Its **Last Synced** date reflects sale returns rather than sales. Sync the original sale first; if the cloud reports a conflicting return or refund, review the records before retrying. Cloud Connector receiver updates may be required for the new behavior.
+
+## Workstation Cash Register Numbers - 2026-12-22
+
+- New cash registers opened on a workstation include its configured location and station IDs. For example, location **01**, station **01**, year **2026**, and sequence **2** produce **CR01012026-000002**. Existing registers keep their original numbers. Configure both workstation IDs before opening a new register.
+
+## Workstation Sales and Cash Register Sync - 2026-12-22
+
+- When syncing sales, a missing cloud cash register or Connector route is reported as a pending register-close warning with the register ID. Check the sales result and verify the invoices in the cloud; investigate the register and Connector API before retrying. The register remains pending until it is successfully closed in the cloud.
+
+## Stock reindex progress - 2026-12-21
+
+- Open notifications and compare the item number and location over time. Check the job status before starting another run.
+
+## Cancelling a stock reindex - 2026-12-21
+
+- Click **Cancel** on the intended notification and wait for **Cancelled**. If a complete rebuild is required, start a new run only after the earlier one has stopped.
+
+## Rebuilt stock costs and returns - 2026-12-21
+
+- After completion, run **Profit / Loss** for the same period and location. Check linked returns against the original purchase cost and standalone returns against their saved cost.
+
+## Customer IDs in Sales List - 2026-12-19
+
+- In **Sales List**, point to **Customer Name** in the invoice row to distinguish customers with similar names.
+
+## Download invoice products as Excel - 2026-12-19
+
+- Choose **Sales List → Actions → Download Excel**, then **Add Sale → Import Products**. Review the lines, select the customer and verify tax and payments before saving a new invoice.
+
+## Imported prices and discounts - 2026-12-19
+
+- Check base-unit quantities and prices. Free units use separate zero-price rows. Fixed or combined discounts can appear as a net price with zero additional discount.
+
+## WooCommerce order sync - 2026-12-17
+
+- Retry the affected order period and compare order numbers near the start and end of the period with WooCommerce.
+
+## Expense payment accounts - 2026-12-17
+
+- Check the method mapping in **Business Locations → Edit**. In **Payment Account Report**, filter by **Not Linked** and review older payments individually before linking.
+
+## Missing products during download - 2026-12-17
+
+- Run **Synchronization → Download Synchronization → Products → Sync** and wait for completion. Compare both lists with matching location and status filters, then search for any missing SKU.
+
+## Sales totals and payment status during sync - 2026-12-17
+
+- Run **Upload Synchronization → Sales → Sync**. Compare the same workstation and dates, including invoice totals, payments and balances. Review any invoices still pending.
+
+## Sales sync retries - 2026-12-17
+
+- Allow the first manual check to finish. If older invoices cannot be verified, update the cloud Connector and retry **Sales**. Check the invoice before entering another payment.
+
+## Default location on Add Sale - 2026-12-17
+
+- Set **Users → Settings → Interface → Default Location** for the intended user. Reopen **Add Sale** and confirm the location before saving if a warning appears.
+
+## Location license coverage - 2026-12-17
+
+- If a preferred branch is unavailable, check the subscription’s location allowance and the user’s access. Select an eligible branch before entering the sale.
+
+## Cash register report performance - 2026-12-17
+
+- Choose dates and filters in the register report. Check the matching records and page through the results to inspect individual registers.
+
+## Stock reindex coordination - 2026-12-17
+
+- Check notifications for an existing job before requesting another. If it stays queued, ask the administrator to check the queue worker.
+
+## Browser receipt printing - 2026-12-15
+
+- Choose **Hardware Setup → Printers → Receipt printer → Browser based** and save on this till. Use a checkout that prints receipts. Save-only and suspended sales do not trigger this preview.
+
+## Restoring a customer display - 2026-12-15
+
+- Allow pop-ups and window management when prompted. Move the display to the second monitor, close POS and reopen in the same browser profile. Reconnect the monitor if needed.
+
+## Classic receipt amounts - 2026-12-14
+
+- Preview a Classic invoice with item taxes and check **Amount**, **Sales Tax Rate**, tax payable and the inclusive value in sequence.
+
+## Fractional unit tax - 2026-12-14
+
+- Check the line tax on a multi-unit sale. At 18% on 1,725.00, each unit carries 310.50 tax. For 1,286 units the tax is 399,303.00.
+
+## Product history by location - 2026-12-14
+
+- Open **Product Stock History** and select the branch tab. A history tab can remain available for review even when you cannot reindex that branch.
+
+## Editing drafts in Big Buttons - 2026-12-14
+
+- Open the draft from the list, check the restored items and choose whether to save the draft again or finalize the sale.
+
+## Big Buttons exit - 2026-12-14
+
+- Save any cart you need to keep, then tap **EXIT**. Use **Logout** to end the session.
 
 ## Draft on Big Buttons - 2026-12-14
 
@@ -45,7 +342,7 @@
 
 ## Stock Adjustment Product Groups - 2026-12-11
 
-- On **Add Stock Adjustment**, select a business location, search for a variable product, and choose **Group (All)**. Review the quantity or count for each variation before saving.
+- On **Add Stock Adjustment**, choose the location and type, search for the variable product and choose **Group (All)** if offered. Wait for loading and compare the rows with your list. Check quantities or enter each physical count for **Stock Take**. Review differences and any recovery amount before saving.
 
 ## Copy Quotation - 2026-12-11
 

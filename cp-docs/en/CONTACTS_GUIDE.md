@@ -131,6 +131,29 @@ The **Ledger** shows a contact's complete transaction history — every purchase
 
 You can also open the ledger directly from the top navigation. Click **Contact Ledger** beside **Payment to Supplier**, search by name or mobile, and select a customer, supplier, or barterer. The search follows your contact permissions.
 
+### Reconcile cancelled invoices
+
+An FBR digital invoice marked **Invoice Canceled** remains available for reference in **Sales List**. Its amount and related payments are excluded from customer balances and **Total Sale Due**. Ledger calculations exclude cancellations both before the selected dates and within them. Refresh the payment selection if an invoice was cancelled while the collection form was open.
+
+### Apply Ledger Discount 3
+
+1. Select the location in **Business Settings → Contact**, enable **Ledger Discount 3** and save. Check the configured label if **Add Invoice Discount** has a different name.
+2. Open the contact’s **Ledger** and select the discount action. For a contact who buys and supplies, choose **Supplier purchases** or **Customer sales**.
+3. Choose the location, load invoices and check the selected rows. Enter the discount percentage or amount and verify the total. If the invoices have changed, reload them before submitting.
+
+**Supplier purchases.** The discount reduces the cost assigned to eligible purchase lines. Choose **Submit and Reindex** to rebuild the affected product costs, or submit and reindex later. Check that the correct invoices remain listed when editing. If a discount already has payments against it, replacement or deletion is blocked.
+
+**Customer sales.** Select finalized sales. Returned and free units are excluded. The calculation uses line values after line discounts and before tax and invoice-wide discounts. Saving credits the customer and reduces margin on the original sale dates immediately. A later stock reindex preserves the customer discount. A linked discount blocks deletion of the sale or affected lines and changes to the customer or sale status. Review the linked credit before making a correction.
+
+### Review existing supplier allocations
+
+1. Open **Business Settings → Contact → Recalculate Ledger Discount 3** for the intended location. Check the location and the preview counts. No changes occur during preview.
+2. If **0 to correct** appears, review any skipped items and close the window. No correction is needed for unchanged entries. If inputs changed, use **Refresh preview**.
+3. Review the proposed allocations. Choose **Automatically reindex affected products at this location** or plan a manual stock reindex. Check the confirmation box and click **Apply corrections**.
+4. Keep the page open during automatic reindexing. If interrupted, use **Resume reindex** when offered. Verify **Profit / Loss** for the affected sale dates.
+
+This maintenance action preserves supplier payments, discount totals and recorded percentages. It updates purchase cost allocations only.
+
 ### Save Ledger Column Preferences
 
 1. Open **User Profile → Indexes Column Visibility → Contact Ledger**.
@@ -239,7 +262,7 @@ If your contacts have addresses, you can view them on a map:
 |---|---|---|
 | **Default Contact ID Prefix** | Sets a prefix for the existing default auto-generated Contact ID | **Settings → Business Settings → Prefixes** |
 | **Contact ID Generator Prefix** | Sets a prefix for IDs from a saved Contact ID Auto Generator | **Merchants → Contact ID Auto Generate** |
-| **Credit Limit** | Maximum amount a customer can owe you before the system warns you | Set per contact when editing |
+| **Credit Limit** | A limit of 0.00 requires full payment on final sales. A blank limit leaves credit unrestricted by this setting. | Set per contact when editing |
 | **Pay Terms** | Default payment terms for new contacts | Set per contact or in Business Settings |
 | **Custom Fields** | Extra fields to track additional information | **Settings → Business Settings → Custom Labels** |
 
